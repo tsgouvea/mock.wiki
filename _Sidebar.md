@@ -1,5 +1,5 @@
 * [Home](https://github.com/tsgouvea/mock/wiki/Home)
 * [Installation](https://github.com/tsgouvea/mock/wiki/Installation)
     * [Prerequisites](https://github.com/tsgouvea/mock/wiki/Prerequisites)
-* [Credits and acknowledgments](https://github.com/tsgouvea/mock/wiki/Credits)
 * [Glossary](https://github.com/tsgouvea/mock/wiki/Glossary)
+* [Credits and acknowledgments](https://github.com/tsgouvea/mock/wiki/Credits)
